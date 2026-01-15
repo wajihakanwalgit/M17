@@ -9,4 +9,3 @@ blue=int(input("How many blue balls are there? "))
 total=orange+blue
 print(prob_a_and_b(orange,blue,total))
 print("probablity of picking an orange first and then a blue is")
-u
